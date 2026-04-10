@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-laundry: 'LaundryGothic', sans-serif;
+  --color-primary: #ff7700;
+}
+
+@font-face {
+  font-family: 'LaundryGothic';
+  src: url('/fonts/LaundryGothicBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LaundryGothic';
+  src: url('/fonts/LaundryGothicRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+body {
+  font-family: 'Pretendard', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
